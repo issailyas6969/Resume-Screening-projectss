@@ -42,7 +42,7 @@ if not groq_key:
 # ================================
 llm = ChatGroq(
     groq_api_key=groq_key.strip(),
-    model_name="llama-3.1-8b-instant"
+    model_name="openai/gpt-oss-20b"
 )
 
 
